@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    // Kök package.json `"type": "module"` taşıyor. Node16 çözümlemesi bu durumda
+    // uzantısız göreli içe aktarımları reddeder (TS2835); Playwright'ın kendi
+    // yükleyicisi ise onları sorunsuz çözer. Bundler çözümlemesi ikisini uzlaştırır
+    // ve uygulamanın kök tsconfig'iyle de aynı hizada kalır.
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": ["./**/*.ts", "../playwright.config.ts"]
+}

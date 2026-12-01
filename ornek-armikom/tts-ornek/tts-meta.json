@@ -1,0 +1,694 @@
+{
+  "module": "modul-01",
+  "voice": "tr-TR-Chirp3-HD-Kore",
+  "language": "tr-TR",
+  "mode": "narrated",
+  "source": "capture+render",
+  "gap_ms": 250,
+  "tail_ms": 1200,
+  "raw_duration_ms": 53680,
+  "output_duration_ms": 341521,
+  "generated_at": "2026-09-29T13:33:40.727Z",
+  "files": [
+    {
+      "index": 0,
+      "hash": "34c3c7a5696f75cafec7d02b479f6c7328ae6d0a62ae3c2c366e82efdae48576",
+      "text": "Armikom Konsol eğitim serisine hoş geldiniz. Bu ilk modülde ekranı tanıyacağız.",
+      "file": "34c3c7a5696f75cafec7d02b479f6c7328ae6d0a62ae3c2c366e82efdae48576.mp3",
+      "duration_ms": 4896,
+      "timestamp_ms": 800,
+      "raw_timestamp_ms": 800,
+      "freeze_ms": 4838
+    },
+    {
+      "index": 1,
+      "hash": "b1aabf5cf58a24c76c86bf24e98e811704147d6f325fa9db3cf1d1ca9cbb2d27",
+      "text": "Konsol bir alarm alma merkezinin çalışma ekranıdır. Bir vardiya burada geçer.",
+      "file": "b1aabf5cf58a24c76c86bf24e98e811704147d6f325fa9db3cf1d1ca9cbb2d27.mp3",
+      "duration_ms": 5088,
+      "timestamp_ms": 5946,
+      "raw_timestamp_ms": 1108,
+      "freeze_ms": 4852
+    },
+    {
+      "index": 2,
+      "hash": "8463dae9e6d395910a950b7305a0fd3ea9a35676941a229cac72df143ffe831d",
+      "text": "Solda merkezin saati ve sunucunun durumu yazar. Giriş yapmadan önce sistemin ayakta olduğunu buradan görürsünüz.",
+      "file": "8463dae9e6d395910a950b7305a0fd3ea9a35676941a229cac72df143ffe831d.mp3",
+      "duration_ms": 7344,
+      "timestamp_ms": 11284,
+      "raw_timestamp_ms": 1594,
+      "freeze_ms": 7267
+    },
+    {
+      "index": 3,
+      "hash": "b01467d639c113a11bf6b3773f00db3c21576b7f3b5538ee56417e19e5f3f95f",
+      "text": "Karşımızda giriş formu var. Önce kullanıcı adı.",
+      "file": "b01467d639c113a11bf6b3773f00db3c21576b7f3b5538ee56417e19e5f3f95f.mp3",
+      "duration_ms": 3048,
+      "timestamp_ms": 18878,
+      "raw_timestamp_ms": 1921,
+      "freeze_ms": 2974
+    },
+    {
+      "index": 4,
+      "hash": "22aa3b76cd505cbf4833c8859b9cb39e1f54b7c68b8953c066aa8c667fd8dde9",
+      "text": "Altında parola.",
+      "file": "22aa3b76cd505cbf4833c8859b9cb39e1f54b7c68b8953c066aa8c667fd8dde9.mp3",
+      "duration_ms": 1248,
+      "timestamp_ms": 22176,
+      "raw_timestamp_ms": 2245,
+      "freeze_ms": 1173
+    },
+    {
+      "index": 5,
+      "hash": "0098dd27069f9432301692d04a13f3e0296b0d50017edec1bf55456a1deb0c69",
+      "text": "Bu kutu yalnızca kullanıcı adınızı hatırlar. Parolanızı hiçbir zaman saklamaz.",
+      "file": "0098dd27069f9432301692d04a13f3e0296b0d50017edec1bf55456a1deb0c69.mp3",
+      "duration_ms": 4824,
+      "timestamp_ms": 23674,
+      "raw_timestamp_ms": 2570,
+      "freeze_ms": 4614
+    },
+    {
+      "index": 6,
+      "hash": "5d61c35c6d184e17ec764640b9e3c2eac8eb8e56ca33daad6f09e5ab5a6a3668",
+      "text": "Bilgileri girip giriş yapıyoruz.",
+      "file": "5d61c35c6d184e17ec764640b9e3c2eac8eb8e56ca33daad6f09e5ab5a6a3668.mp3",
+      "duration_ms": 2664,
+      "timestamp_ms": 28748,
+      "raw_timestamp_ms": 3030,
+      "freeze_ms": 552
+    },
+    {
+      "index": 7,
+      "hash": "1d15c4f13c5c15331d2eeb24c9401a9250c53ad5919b6b2e777bfa1fa38e5184",
+      "text": "Giriş yapar yapmaz Alarmlar ekranındayız. Konsol sizi hep buraya bırakır — çünkü iş burada.",
+      "file": "1d15c4f13c5c15331d2eeb24c9401a9250c53ad5919b6b2e777bfa1fa38e5184.mp3",
+      "duration_ms": 7848,
+      "timestamp_ms": 31662,
+      "raw_timestamp_ms": 5392,
+      "freeze_ms": 7758
+    },
+    {
+      "index": 8,
+      "hash": "94f822d696057eb16a13a56c4a7ecd82628b60b511a340851864dcd42eee3246",
+      "text": "Üst çubuğu tanıyalım. Bu çubuk her ekranda aynı yerde durur.",
+      "file": "94f822d696057eb16a13a56c4a7ecd82628b60b511a340851864dcd42eee3246.mp3",
+      "duration_ms": 4944,
+      "timestamp_ms": 39760,
+      "raw_timestamp_ms": 5732,
+      "freeze_ms": 4865
+    },
+    {
+      "index": 9,
+      "hash": "eb708a890a7ed935b272b7f5ba143832d90e698bed789fa54e393da16b0ba176",
+      "text": "Solda dokuz başlık var: Alarmlar, Sinyaller, Aboneler, Servis, Rehber, Aramalar, Kayıtlar, Raporlar ve Yönetim.",
+      "file": "eb708a890a7ed935b272b7f5ba143832d90e698bed789fa54e393da16b0ba176.mp3",
+      "duration_ms": 8496,
+      "timestamp_ms": 44954,
+      "raw_timestamp_ms": 6061,
+      "freeze_ms": 8401
+    },
+    {
+      "index": 10,
+      "hash": "7ed11e4180f1f492225f443da163d452974c91249dec7ecb88b8e5301a0380c4",
+      "text": "Menüdeki sıra sık kullanılana göredir. Bu eğitimin sırası ise öğrenme sırasıdır; ikisi aynı değil.",
+      "file": "7ed11e4180f1f492225f443da163d452974c91249dec7ecb88b8e5301a0380c4.mp3",
+      "duration_ms": 7416,
+      "timestamp_ms": 53700,
+      "raw_timestamp_ms": 6406,
+      "freeze_ms": 7337
+    },
+    {
+      "index": 11,
+      "hash": "b64e74cafc89ef83ad2d2b175e85b17e24a6b0bbe7688dedde0cfc6f32e7199b",
+      "text": "Alarmlar başlığındaki sayı, bekleyen alarm sayısıdır. Konsoldaki tek rozet budur.",
+      "file": "b64e74cafc89ef83ad2d2b175e85b17e24a6b0bbe7688dedde0cfc6f32e7199b.mp3",
+      "duration_ms": 6168,
+      "timestamp_ms": 61366,
+      "raw_timestamp_ms": 6735,
+      "freeze_ms": 6106
+    },
+    {
+      "index": 12,
+      "hash": "a5dec028f31fef8398f5db5d0de60e79b09a01e8f64a78011312ba3f64e0baa0",
+      "text": "Bilerek tek: her şeye rozet koyarsanız, önemli olanı kimse görmez.",
+      "file": "a5dec028f31fef8398f5db5d0de60e79b09a01e8f64a78011312ba3f64e0baa0.mp3",
+      "duration_ms": 4896,
+      "timestamp_ms": 67784,
+      "raw_timestamp_ms": 7047,
+      "freeze_ms": 4816
+    },
+    {
+      "index": 13,
+      "hash": "209036f677c462d88b4c063cc59b890a3a1342b8e16fff15fce79859badfcbbf",
+      "text": "Yanındaki arama, abone numarası, ad, telefon ve adresle çalışır.",
+      "file": "209036f677c462d88b4c063cc59b890a3a1342b8e16fff15fce79859badfcbbf.mp3",
+      "duration_ms": 5544,
+      "timestamp_ms": 72930,
+      "raw_timestamp_ms": 7377,
+      "freeze_ms": 5460
+    },
+    {
+      "index": 14,
+      "hash": "3115324a83954c86ef59e3fbb603d2507ae931a808187529e8cf25ef01b28bad",
+      "text": "Sağ uçta kullanıcı menüsü. Yanındaki numara sizin dahilinizdir; aramalar bu numaradan başlar.",
+      "file": "3115324a83954c86ef59e3fbb603d2507ae931a808187529e8cf25ef01b28bad.mp3",
+      "duration_ms": 6456,
+      "timestamp_ms": 78724,
+      "raw_timestamp_ms": 7711,
+      "freeze_ms": 6374
+    },
+    {
+      "index": 15,
+      "hash": "9695204e4a2dc74ddd4f451da83fd2c238f7332d5fb21141349c4f2f4d90e94f",
+      "text": "Şimdi ekrandaki en önemli öğeye geldik. Sağ üstteki bu küçük rozet, canlılık göstergesi.",
+      "file": "9695204e4a2dc74ddd4f451da83fd2c238f7332d5fb21141349c4f2f4d90e94f.mp3",
+      "duration_ms": 6504,
+      "timestamp_ms": 85430,
+      "raw_timestamp_ms": 8043,
+      "freeze_ms": 6440
+    },
+    {
+      "index": 16,
+      "hash": "7e7ea5f07857642f4abbd744b7d714f338250eb79565b6def86f831ad6417558",
+      "text": "Şu anda \"Canlı\" yazıyor: sunucu olayları anında gönderiyor, beklemeniz gereken bir şey yok.",
+      "file": "7e7ea5f07857642f4abbd744b7d714f338250eb79565b6def86f831ad6417558.mp3",
+      "duration_ms": 6144,
+      "timestamp_ms": 92184,
+      "raw_timestamp_ms": 8357,
+      "freeze_ms": 6048
+    },
+    {
+      "index": 17,
+      "hash": "3ffcf8f78705d03e463d950fd4d87c974ba4b6713468f5e2ace65b72d17e8282",
+      "text": "Bu modülden tek bir cümle aklınızda kalacaksa şu olsun: konsol canlılık konusunda asla yalan söylemez.",
+      "file": "3ffcf8f78705d03e463d950fd4d87c974ba4b6713468f5e2ace65b72d17e8282.mp3",
+      "duration_ms": 6648,
+      "timestamp_ms": 98578,
+      "raw_timestamp_ms": 8703,
+      "freeze_ms": 6591
+    },
+    {
+      "index": 18,
+      "hash": "9b150e8ea33f86a1f6914498e537a375b270ea0175a648d0eb720e5a80ee76ab",
+      "text": "Sağ üste bakmadan \"ekran duruyor\" demeyin. Rozetin diğer hâllerini ve ne yapmanız gerektiğini ayrı bir eğitimde göreceğiz.",
+      "file": "9b150e8ea33f86a1f6914498e537a375b270ea0175a648d0eb720e5a80ee76ab.mp3",
+      "duration_ms": 7056,
+      "timestamp_ms": 105476,
+      "raw_timestamp_ms": 9010,
+      "freeze_ms": 6943
+    },
+    {
+      "index": 19,
+      "hash": "9492e0258ef7948e9f05e21522997bcecfe053b8be31aae0e638e5aa35fd857b",
+      "text": "Kullanıcı menüsünü açalım. Kişisel ayarların tamamı burada.",
+      "file": "9492e0258ef7948e9f05e21522997bcecfe053b8be31aae0e638e5aa35fd857b.mp3",
+      "duration_ms": 4584,
+      "timestamp_ms": 112782,
+      "raw_timestamp_ms": 9373,
+      "freeze_ms": 3057
+    },
+    {
+      "index": 20,
+      "hash": "6e3deca5300984023ac8c05a782e5edd73f0b5ee7da4de2714d4b227c15666f0",
+      "text": "En üstte adınız ve rolünüz yazar.",
+      "file": "6e3deca5300984023ac8c05a782e5edd73f0b5ee7da4de2714d4b227c15666f0.mp3",
+      "duration_ms": 2928,
+      "timestamp_ms": 117616,
+      "raw_timestamp_ms": 11150,
+      "freeze_ms": 2839
+    },
+    {
+      "index": 21,
+      "hash": "d91493f3871f0008bad20156d02c880fc9111d0f8f92aee72595694fb8a127d7",
+      "text": "Altında bağlı olduğunuz izleme merkezi: MERKEZ AKM.",
+      "file": "d91493f3871f0008bad20156d02c880fc9111d0f8f92aee72595694fb8a127d7.mp3",
+      "duration_ms": 4056,
+      "timestamp_ms": 120794,
+      "raw_timestamp_ms": 11489,
+      "freeze_ms": 3997
+    },
+    {
+      "index": 22,
+      "hash": "6403403d4852cd84054e65b4d81a34f7df2b06946bb2333e6d990bc06393ed6d",
+      "text": "İzleme merkezi bir sınırdır: ekranda gördüğünüz her kayıt bu merkeze aittir.",
+      "file": "6403403d4852cd84054e65b4d81a34f7df2b06946bb2333e6d990bc06393ed6d.mp3",
+      "duration_ms": 5424,
+      "timestamp_ms": 125100,
+      "raw_timestamp_ms": 11798,
+      "freeze_ms": 5337
+    },
+    {
+      "index": 23,
+      "hash": "014e5ff3f592e7091a9971f0a008a2136d69582605f5497cb1eab16c3cccb098",
+      "text": "Altında yazı boyutu var. Yüzde olarak yazar.",
+      "file": "014e5ff3f592e7091a9971f0a008a2136d69582605f5497cb1eab16c3cccb098.mp3",
+      "duration_ms": 3384,
+      "timestamp_ms": 130774,
+      "raw_timestamp_ms": 12135,
+      "freeze_ms": 3270
+    },
+    {
+      "index": 24,
+      "hash": "c1e5097a3e6334827942e0f296fb5453ec2ccabf45055f85f4442bfa3dd6b77e",
+      "text": "Bir kademe büyütelim.",
+      "file": "c1e5097a3e6334827942e0f296fb5453ec2ccabf45055f85f4442bfa3dd6b77e.mp3",
+      "duration_ms": 1704,
+      "timestamp_ms": 134408,
+      "raw_timestamp_ms": 12499,
+      "freeze_ms": 77
+    },
+    {
+      "index": 25,
+      "hash": "59d0a5d0801f510e88c6d5a02bf10582942f219265d4b8d33eed72accd184881",
+      "text": "Gece vardiyasında gözünüzü yoran bir ekranla çalışmayın. Bu ayar tarayıcınızda kalır.",
+      "file": "59d0a5d0801f510e88c6d5a02bf10582942f219265d4b8d33eed72accd184881.mp3",
+      "duration_ms": 6024,
+      "timestamp_ms": 136362,
+      "raw_timestamp_ms": 14376,
+      "freeze_ms": 5910
+    },
+    {
+      "index": 26,
+      "hash": "14d8ca56360f22b03c79038727956e6cc52f5e377e56e5b689d7a081e7292eef",
+      "text": "Eski boyutuna döndürüyoruz.",
+      "file": "14d8ca56360f22b03c79038727956e6cc52f5e377e56e5b689d7a081e7292eef.mp3",
+      "duration_ms": 1824,
+      "timestamp_ms": 142636,
+      "raw_timestamp_ms": 14740,
+      "freeze_ms": 883
+    },
+    {
+      "index": 27,
+      "hash": "b72022979f5656c9f14fc0b12fcc2cfbcd9cff19a36f9a15550fe6086bd58404",
+      "text": "Yanındaki anahtar koyu temaya geçirir.",
+      "file": "b72022979f5656c9f14fc0b12fcc2cfbcd9cff19a36f9a15550fe6086bd58404.mp3",
+      "duration_ms": 3048,
+      "timestamp_ms": 144710,
+      "raw_timestamp_ms": 15931,
+      "freeze_ms": 1274
+    },
+    {
+      "index": 28,
+      "hash": "fe1c65a2ccf31ca1ff3ec6991e0778ccf632adc756cd0f6039737ebe33f45b05",
+      "text": "Eğitimin geri kalanı açık temada devam edecek.",
+      "file": "fe1c65a2ccf31ca1ff3ec6991e0778ccf632adc756cd0f6039737ebe33f45b05.mp3",
+      "duration_ms": 2736,
+      "timestamp_ms": 148008,
+      "raw_timestamp_ms": 17955,
+      "freeze_ms": 1101
+    },
+    {
+      "index": 29,
+      "hash": "3fac93543602751153bd46afe95956a30712be1dc0fc78d5538d178287a1c715",
+      "text": "Aynı menüdeki dil seçicisi. Konsol altı dilde çalışır.",
+      "file": "3fac93543602751153bd46afe95956a30712be1dc0fc78d5538d178287a1c715.mp3",
+      "duration_ms": 4296,
+      "timestamp_ms": 150994,
+      "raw_timestamp_ms": 19840,
+      "freeze_ms": 3321
+    },
+    {
+      "index": 30,
+      "hash": "1ccbabf1b7ffdf264bd6dabe5725b9f7133b5ba56e805d3a91ae9010e4cb1573",
+      "text": "İngilizceyi seçiyoruz. Ekran yeniden yükleniyor.",
+      "file": "1ccbabf1b7ffdf264bd6dabe5725b9f7133b5ba56e805d3a91ae9010e4cb1573.mp3",
+      "duration_ms": 3936,
+      "timestamp_ms": 155540,
+      "raw_timestamp_ms": 21065,
+      "freeze_ms": 2192
+    },
+    {
+      "index": 31,
+      "hash": "677468637d43371cbcafc07feba98cd81eceae667d7ef56bb8224265ed5533ea",
+      "text": "Menü başlıkları, düğmeler, uyarılar — arayüzün tamamı İngilizce.",
+      "file": "677468637d43371cbcafc07feba98cd81eceae667d7ef56bb8224265ed5533ea.mp3",
+      "duration_ms": 4776,
+      "timestamp_ms": 159726,
+      "raw_timestamp_ms": 23059,
+      "freeze_ms": 4671
+    },
+    {
+      "index": 32,
+      "hash": "6deb613ec45f185413640a8071e494b23b8a53619171db12de3cf4352f49794f",
+      "text": "Türkçeye geri dönelim.",
+      "file": "6deb613ec45f185413640a8071e494b23b8a53619171db12de3cf4352f49794f.mp3",
+      "duration_ms": 1968,
+      "timestamp_ms": 164752,
+      "raw_timestamp_ms": 23414,
+      "freeze_ms": 1024
+    },
+    {
+      "index": 33,
+      "hash": "56b1d6aba93e52e6ca26b01913773dfade16bdf1b581da27aa3c6bb1380a1670",
+      "text": "Dil seçicisi.",
+      "file": "56b1d6aba93e52e6ca26b01913773dfade16bdf1b581da27aa3c6bb1380a1670.mp3",
+      "duration_ms": 1176,
+      "timestamp_ms": 166970,
+      "raw_timestamp_ms": 24608,
+      "freeze_ms": 236
+    },
+    {
+      "index": 34,
+      "hash": "91ee18728f264954af2b2a2989bc284f5c66a35382b286b83be4b11f8f8532e2",
+      "text": "Türkçe.",
+      "file": "91ee18728f264954af2b2a2989bc284f5c66a35382b286b83be4b11f8f8532e2.mp3",
+      "duration_ms": 1536,
+      "timestamp_ms": 168396,
+      "raw_timestamp_ms": 25798,
+      "freeze_ms": 0
+    },
+    {
+      "index": 35,
+      "hash": "5e9c4041a7ec452ffa6dea92e8105d569bb6df6147012d8e03ce7c76595ba2ac",
+      "text": "Aramayı açalım. Klavyeden Kontrol artı K ile de açılır.",
+      "file": "5e9c4041a7ec452ffa6dea92e8105d569bb6df6147012d8e03ce7c76595ba2ac.mp3",
+      "duration_ms": 4944,
+      "timestamp_ms": 170414,
+      "raw_timestamp_ms": 27816,
+      "freeze_ms": 4040
+    },
+    {
+      "index": 36,
+      "hash": "a3defb4bf5d5d83b55b8d9d2de574d951a009d6338f2fdc0415f8d6da6edb962",
+      "text": "Abone numarası, ad, telefon ya da adres yazabilirsiniz.",
+      "file": "a3defb4bf5d5d83b55b8d9d2de574d951a009d6338f2fdc0415f8d6da6edb962.mp3",
+      "duration_ms": 4368,
+      "timestamp_ms": 175608,
+      "raw_timestamp_ms": 28970,
+      "freeze_ms": 4308
+    },
+    {
+      "index": 37,
+      "hash": "01c472e69ca78b211b405f3a0d96a19a66a9d08e765c6878d6e8b2d4a0a06a49",
+      "text": "Tek karakter yetmez; konsol en az iki karakter ister. Aksi hâlde her tuşta sunucuyu yorar.",
+      "file": "01c472e69ca78b211b405f3a0d96a19a66a9d08e765c6878d6e8b2d4a0a06a49.mp3",
+      "duration_ms": 6936,
+      "timestamp_ms": 180226,
+      "raw_timestamp_ms": 29280,
+      "freeze_ms": 6328
+    },
+    {
+      "index": 38,
+      "hash": "cc2c57e2b2d65a426a512e9dd827eb944bd65fe87f70acabd56d28d7581ffe05",
+      "text": "Her sonucun yanında hangi bilgiyle eşleştiği yazar: numara mı, ad mı, telefon mu.",
+      "file": "cc2c57e2b2d65a426a512e9dd827eb944bd65fe87f70acabd56d28d7581ffe05.mp3",
+      "duration_ms": 6456,
+      "timestamp_ms": 187412,
+      "raw_timestamp_ms": 30138,
+      "freeze_ms": 4991
+    },
+    {
+      "index": 39,
+      "hash": "1653a20c3f9ad991db3f94b2ebbfa9f70d6a6f015c2ed72141f4a5e35adca2fa",
+      "text": "Sonuçlarda yön tuşlarıyla gezinir, Enter ile açarsınız. Telefonda birisi varken menü gezilmez.",
+      "file": "1653a20c3f9ad991db3f94b2ebbfa9f70d6a6f015c2ed72141f4a5e35adca2fa.mp3",
+      "duration_ms": 6408,
+      "timestamp_ms": 194118,
+      "raw_timestamp_ms": 31853,
+      "freeze_ms": 5896
+    },
+    {
+      "index": 40,
+      "hash": "63d6aff27d5def0abc1aa21099f253c3d3574f3b240732394247b6ed5cd5b994",
+      "text": "Kullanıcı menüsünü tekrar açalım.",
+      "file": "63d6aff27d5def0abc1aa21099f253c3d3574f3b240732394247b6ed5cd5b994.mp3",
+      "duration_ms": 2448,
+      "timestamp_ms": 200776,
+      "raw_timestamp_ms": 32615,
+      "freeze_ms": 1514
+    },
+    {
+      "index": 41,
+      "hash": "51288385389a0dc02c3c24167ab1a3bcfa64804fa8e344e56c2440e1afbd9520",
+      "text": "Önce \"Hesabım\": kendi hesabınızla ilgili değiştirebildiğiniz her şey burada.",
+      "file": "51288385389a0dc02c3c24167ab1a3bcfa64804fa8e344e56c2440e1afbd9520.mp3",
+      "duration_ms": 5184,
+      "timestamp_ms": 203474,
+      "raw_timestamp_ms": 33799,
+      "freeze_ms": 4239
+    },
+    {
+      "index": 42,
+      "hash": "320fca6abfd9def9fc06c813869a501b2a2b9996ed7e3e97cfeeb084cbe137fd",
+      "text": "Alarm sesi: ses işareti taşıyan bir alarm kuyruğa düştüğünde bu bilgisayar çalar. Kapatırsanız yalnızca siz duymazsınız; alarm yine gelir.",
+      "file": "320fca6abfd9def9fc06c813869a501b2a2b9996ed7e3e97cfeeb084cbe137fd.mp3",
+      "duration_ms": 9336,
+      "timestamp_ms": 208908,
+      "raw_timestamp_ms": 34994,
+      "freeze_ms": 9252
+    },
+    {
+      "index": 43,
+      "hash": "61e549c8c79bec275fbfdfcff05ad2ea738ae297ce44bae79996c3a55bc2826f",
+      "text": "Dahili numaranızı yönetici atar; burada yalnızca görürsünüz.",
+      "file": "61e549c8c79bec275fbfdfcff05ad2ea738ae297ce44bae79996c3a55bc2826f.mp3",
+      "duration_ms": 4488,
+      "timestamp_ms": 218494,
+      "raw_timestamp_ms": 35328,
+      "freeze_ms": 4405
+    },
+    {
+      "index": 44,
+      "hash": "95d2940eed5f5f5503aab225fd0e5f93dd58b2a05ab05893387bd55399c8b0db",
+      "text": "Parolanızı da buradan değiştirirsiniz: önce mevcut parola, sonra yenisi iki kez.",
+      "file": "95d2940eed5f5f5503aab225fd0e5f93dd58b2a05ab05893387bd55399c8b0db.mp3",
+      "duration_ms": 5184,
+      "timestamp_ms": 223232,
+      "raw_timestamp_ms": 35661,
+      "freeze_ms": 5071
+    },
+    {
+      "index": 45,
+      "hash": "26313a4623d2e70ea8f34af5bc2202be3dc1148c9ef1a7ad5f55d21f1fa0787b",
+      "text": "Kapatıyoruz.",
+      "file": "26313a4623d2e70ea8f34af5bc2202be3dc1148c9ef1a7ad5f55d21f1fa0787b.mp3",
+      "duration_ms": 1824,
+      "timestamp_ms": 228666,
+      "raw_timestamp_ms": 36024,
+      "freeze_ms": 891
+    },
+    {
+      "index": 46,
+      "hash": "c48258bd6b680fc8dd910038e7a216a5c9b180600daa70a9bf3d2b3ebcb55150",
+      "text": "Menüye bir kez daha dönelim.",
+      "file": "c48258bd6b680fc8dd910038e7a216a5c9b180600daa70a9bf3d2b3ebcb55150.mp3",
+      "duration_ms": 1704,
+      "timestamp_ms": 230740,
+      "raw_timestamp_ms": 37207,
+      "freeze_ms": 762
+    },
+    {
+      "index": 47,
+      "hash": "bd4b356f186daee77fc380dbf99bb4f98ba986a5bebbbc309abd13bef9ab9c9d",
+      "text": "\"Yetkilerim\" ekranına giriyoruz.",
+      "file": "bd4b356f186daee77fc380dbf99bb4f98ba986a5bebbbc309abd13bef9ab9c9d.mp3",
+      "duration_ms": 1968,
+      "timestamp_ms": 232694,
+      "raw_timestamp_ms": 38399,
+      "freeze_ms": 212
+    },
+    {
+      "index": 48,
+      "hash": "c418cac7ce79d9806967bffaef01e31a095795f331fcd2df85d8ae1b076a6fb3",
+      "text": "En üstte oturumunuzun özeti var: kullanıcı, izleme merkezi, dahili numara.",
+      "file": "c418cac7ce79d9806967bffaef01e31a095795f331fcd2df85d8ae1b076a6fb3.mp3",
+      "duration_ms": 5376,
+      "timestamp_ms": 234912,
+      "raw_timestamp_ms": 40405,
+      "freeze_ms": 5318
+    },
+    {
+      "index": 49,
+      "hash": "4ec6b8e8354c126603aa6e54b0b5cf2b4195465ef466beebdab9e0b5f6807958",
+      "text": "Altındaki liste ise oturumunuzun taşıdığı yetkilerin tamamıdır.",
+      "file": "4ec6b8e8354c126603aa6e54b0b5cf2b4195465ef466beebdab9e0b5f6807958.mp3",
+      "duration_ms": 4416,
+      "timestamp_ms": 240538,
+      "raw_timestamp_ms": 40713,
+      "freeze_ms": 4333
+    },
+    {
+      "index": 50,
+      "hash": "41162bd27e744555fcb4bd7bb94bb1add00f9140f63d102db233110d2190b98d",
+      "text": "Bu yetki size ait. Alarmları işleyebilirsiniz.",
+      "file": "41162bd27e744555fcb4bd7bb94bb1add00f9140f63d102db233110d2190b98d.mp3",
+      "duration_ms": 3528,
+      "timestamp_ms": 245204,
+      "raw_timestamp_ms": 41046,
+      "freeze_ms": 3438
+    },
+    {
+      "index": 51,
+      "hash": "559025dff30f8f38e3ddb534e829e7aedfa2c2aebd45cde3fc781041f28f4033",
+      "text": "Konsolda rol tablosu yoktur. Bir düğmeyi görüyorsanız o yetkiye sahipsiniz demektir.",
+      "file": "559025dff30f8f38e3ddb534e829e7aedfa2c2aebd45cde3fc781041f28f4033.mp3",
+      "duration_ms": 5328,
+      "timestamp_ms": 248982,
+      "raw_timestamp_ms": 41386,
+      "freeze_ms": 5273
+    },
+    {
+      "index": 52,
+      "hash": "36add594ad3b438fbf69842803931c8aa4ed5c239967326939c4b1cf56bc6f03",
+      "text": "Göremiyorsanız yetkiniz yoktur. Konsol size bir düğme gösterip sonra reddetmez — bunu bir kusur sayarız.",
+      "file": "36add594ad3b438fbf69842803931c8aa4ed5c239967326939c4b1cf56bc6f03.mp3",
+      "duration_ms": 6984,
+      "timestamp_ms": 254560,
+      "raw_timestamp_ms": 41691,
+      "freeze_ms": 6642
+    },
+    {
+      "index": 53,
+      "hash": "c7d1b08e5de96e684658f1109cb80a5248572972b7a99c861347c05e804c8b01",
+      "text": "Son bir şey kaldı: konsol sizi hareketsiz bulursa ne yapar?",
+      "file": "c7d1b08e5de96e684658f1109cb80a5248572972b7a99c861347c05e804c8b01.mp3",
+      "duration_ms": 3888,
+      "timestamp_ms": 261794,
+      "raw_timestamp_ms": 42283,
+      "freeze_ms": 3826
+    },
+    {
+      "index": 54,
+      "hash": "fc0a2df3270bf1ba1de8f783f87a29765fdf37b908b18579febc087412ce5681",
+      "text": "Ekrandan on beş dakika uzak kalırsanız önce uyarır. Şimdi o süreyi ileri saracağız.",
+      "file": "fc0a2df3270bf1ba1de8f783f87a29765fdf37b908b18579febc087412ce5681.mp3",
+      "duration_ms": 5808,
+      "timestamp_ms": 265932,
+      "raw_timestamp_ms": 42595,
+      "freeze_ms": 4907
+    },
+    {
+      "index": 55,
+      "hash": "1b6cf5989f57947eaa22b67fb3105bfbb695f78192fe5df90129da5ac28aa54a",
+      "text": "İşte uyarı. Geri sayım başladı ve ekranın kilitlenmesine az kaldı.",
+      "file": "1b6cf5989f57947eaa22b67fb3105bfbb695f78192fe5df90129da5ac28aa54a.mp3",
+      "duration_ms": 5016,
+      "timestamp_ms": 271990,
+      "raw_timestamp_ms": 43746,
+      "freeze_ms": 4888
+    },
+    {
+      "index": 56,
+      "hash": "e14f646c95db7cdad49e0dd07cbd20c4e304ca9e716cb3021d573f6b26ec286c",
+      "text": "\"Açık kal\" derseniz sayaç sıfırlanır ve çalışmaya devam edersiniz.",
+      "file": "e14f646c95db7cdad49e0dd07cbd20c4e304ca9e716cb3021d573f6b26ec286c.mp3",
+      "duration_ms": 4776,
+      "timestamp_ms": 277256,
+      "raw_timestamp_ms": 44124,
+      "freeze_ms": 3890
+    },
+    {
+      "index": 57,
+      "hash": "53ee34d120f5e2d6fa685ba5f94860cc53703a609e6835bc9c9ac22da7044b02",
+      "text": "Şimdi de masadan kalktığımızı ve hiçbir şey yapmadığımızı varsayalım.",
+      "file": "53ee34d120f5e2d6fa685ba5f94860cc53703a609e6835bc9c9ac22da7044b02.mp3",
+      "duration_ms": 3936,
+      "timestamp_ms": 282282,
+      "raw_timestamp_ms": 45260,
+      "freeze_ms": 2976
+    },
+    {
+      "index": 58,
+      "hash": "c7423b88d3c743e5f293904ffd2b9ce481fefe874ea29c9a7c453a74cbe8dac1",
+      "text": "Ekran kilitlendi. Buradaki en kritik cümle şu satırda yazıyor.",
+      "file": "c7423b88d3c743e5f293904ffd2b9ce481fefe874ea29c9a7c453a74cbe8dac1.mp3",
+      "duration_ms": 5016,
+      "timestamp_ms": 286468,
+      "raw_timestamp_ms": 46470,
+      "freeze_ms": 4937
+    },
+    {
+      "index": 59,
+      "hash": "cebe7d32c6a300962e17634812a7b3921aa8a61dd15ca7897956f091d1c52952",
+      "text": "Kilit yalnızca ekranı kapatır. Alarm akışı açık kalır ve alarm sesi çalmaya devam eder.",
+      "file": "cebe7d32c6a300962e17634812a7b3921aa8a61dd15ca7897956f091d1c52952.mp3",
+      "duration_ms": 6528,
+      "timestamp_ms": 291734,
+      "raw_timestamp_ms": 46799,
+      "freeze_ms": 6385
+    },
+    {
+      "index": 60,
+      "hash": "479baa0d8e4290dee7f21b78553ff9b3df5c23eb64f0123b49890bbad786f3c2",
+      "text": "Yani kilitliyken alarm kaçmaz. Bunu bilerek yazdık: sağır kalan bir alarm konsolu, bu ekranın yapabileceği en kötü şeydir.",
+      "file": "479baa0d8e4290dee7f21b78553ff9b3df5c23eb64f0123b49890bbad786f3c2.mp3",
+      "duration_ms": 7944,
+      "timestamp_ms": 298512,
+      "raw_timestamp_ms": 47192,
+      "freeze_ms": 7839
+    },
+    {
+      "index": 61,
+      "hash": "921e2569aab4b46245b171241ed9987be30f83b780001fea10d27d94ac5c53e3",
+      "text": "Açmak için kendi parolanızı girersiniz.",
+      "file": "921e2569aab4b46245b171241ed9987be30f83b780001fea10d27d94ac5c53e3.mp3",
+      "duration_ms": 2496,
+      "timestamp_ms": 306706,
+      "raw_timestamp_ms": 47547,
+      "freeze_ms": 2438
+    },
+    {
+      "index": 62,
+      "hash": "fb3d7e383488eed186cf5085e776ca112d0e9b5d5bcd37b9ccd0fa7506b15b11",
+      "text": "Dikkat: bu bir kilit, giriş ekranı değil. Buradan başka bir kullanıcıya geçemezsiniz.",
+      "file": "fb3d7e383488eed186cf5085e776ca112d0e9b5d5bcd37b9ccd0fa7506b15b11.mp3",
+      "duration_ms": 5448,
+      "timestamp_ms": 309452,
+      "raw_timestamp_ms": 47855,
+      "freeze_ms": 5392
+    },
+    {
+      "index": 63,
+      "hash": "28a90c446177a3940891685ba0525872aae3849c33dc45d050a9836728cf6b37",
+      "text": "Kilidi açıyoruz.",
+      "file": "28a90c446177a3940891685ba0525872aae3849c33dc45d050a9836728cf6b37.mp3",
+      "duration_ms": 2088,
+      "timestamp_ms": 315150,
+      "raw_timestamp_ms": 48161,
+      "freeze_ms": 0
+    },
+    {
+      "index": 64,
+      "hash": "5aa74e2daa8b0151d508ae04b8752d8a322820850256e10c73d8bbe0ece03adc",
+      "text": "Modülü bitirdik. Artık ekranda nerede ne olduğunu biliyorsunuz.",
+      "file": "5aa74e2daa8b0151d508ae04b8752d8a322820850256e10c73d8bbe0ece03adc.mp3",
+      "duration_ms": 4464,
+      "timestamp_ms": 317779,
+      "raw_timestamp_ms": 50790,
+      "freeze_ms": 4406
+    },
+    {
+      "index": 65,
+      "hash": "22f6a848b60f2c9e014eca4dd8203775977a8ba4c766b299ee0a52c1ae07ffac",
+      "text": "Bu videodaki abone adları ve sinyal adları uydurmadır: TEST FİRMASI gerçek bir müşteri değildir.",
+      "file": "22f6a848b60f2c9e014eca4dd8203775977a8ba4c766b299ee0a52c1ae07ffac.mp3",
+      "duration_ms": 6144,
+      "timestamp_ms": 322493,
+      "raw_timestamp_ms": 51098,
+      "freeze_ms": 6087
+    },
+    {
+      "index": 66,
+      "hash": "accb1f635e94f2e9e45bbf6d828cd0c6332532d2c2550a71a017345b31e16661",
+      "text": "Bir soru bırakalım: ekranın canlı olduğunu nereden anlarsınız, izleme merkezinizin adı nerede yazar?",
+      "file": "accb1f635e94f2e9e45bbf6d828cd0c6332532d2c2550a71a017345b31e16661.mp3",
+      "duration_ms": 6528,
+      "timestamp_ms": 328887,
+      "raw_timestamp_ms": 51405,
+      "freeze_ms": 6473
+    },
+    {
+      "index": 67,
+      "hash": "ae5bd504305b865ebc31ca016ae18d90516fe0803e39a310aab033c2e611384b",
+      "text": "Cevabı biliyorsanız bir sonraki modüle, alarm kuyruğuna geçebiliriz.",
+      "file": "ae5bd504305b865ebc31ca016ae18d90516fe0803e39a310aab033c2e611384b.mp3",
+      "duration_ms": 4656,
+      "timestamp_ms": 335665,
+      "raw_timestamp_ms": 51710,
+      "freeze_ms": 3913
+    }
+  ]
+}

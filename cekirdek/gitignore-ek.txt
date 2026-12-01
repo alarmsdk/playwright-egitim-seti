@@ -1,0 +1,27 @@
+
+# Eğitim/pazarlama videoları (playwright/)
+# TTS önbelleği (*.mp3) pahalıdır ama büyüktür: tts-meta.json sürümlenir, sesler
+# yeniden üretilebilir olduğu için sürümlenmez. Bkz. playwright/README.md.
+playwright/videos/
+playwright/screenshots/
+playwright/upload/
+playwright/tts/**/*.mp3
+playwright/tts/**/*.wav
+playwright/tts/**/_merged.wav
+playwright/tts/**/*.fast.json
+# Yakalama koşusunun çıktıları: bir çekime özgü ham zaman damgaları ve yerel yollar.
+# `tts-meta.json` sürümlenir (çeviri işinin kaynağı), bunlar sürümlenmez.
+playwright/tts/**/capture.json
+playwright/tts/**/tts-meta.capture.json
+playwright/tts/**/_filter.txt
+playwright/.cache/
+playwright-report/
+blob-report/
+test-results/
+
+# tsc çıktısı (playwright/ kaynakları yalnızca .ts)
+playwright/**/*.js
+playwright/**/*.js.map
+playwright/**/*.d.ts
+playwright/**/*.d.ts.map
+
